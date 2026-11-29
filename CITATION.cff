@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Cavity-focused sampling with a Primus transformer for resection cavity segmentation in brain metastasis MRI"
+message: "If you use this code, please cite the associated MICCAI 2026 BraTS-METS paper."
+type: software
+
+authors:
+  - family-names: "Bollepalli"
+    given-names: "Sri Sai Hemanth"
+    orcid: "https://orcid.org/0009-0009-8684-6763"
+
+repository-code: https://github.com/sshemanth/brats-mets-primus-rc
+license: MIT
+
+preferred-citation:
+  type: conference-paper
+  title: "Region-Aware Residual Encoder nnU-Net for Multi-Region Brain Metastasis Segmentation"
+  authors:
+    - family-names: "Bollepalli"
+      given-names: "Sri Sai Hemanth"
+      orcid: "https://orcid.org/0009-0009-8684-6763"
+  collection-title: "Medical Image Computing and Computer Assisted Intervention -- MICCAI 2026 Workshops and Challenges"
+  collection-type: book
+  publisher:
+    name: "Springer Nature Switzerland"
+  volume: "LNCS 17253"
+  year: 2026
+  url: "https://papers.miccai.org/miccai-2026-sat/BraTS_METS_008.html"
